@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/ShoppingCart/FileContentIndex
+/.vs/ShoppingCart/v17
+/.vs/slnx.sqlite
+/.vs/VSWorkspaceState.json
