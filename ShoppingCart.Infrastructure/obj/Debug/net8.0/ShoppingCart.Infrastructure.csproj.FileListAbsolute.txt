@@ -1,0 +1,32 @@
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Infrastructure.deps.json
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Infrastructure.dll
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Infrastructure.pdb
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Core.pdb
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.csproj.AssemblyReference.cache
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.AssemblyInfoInputs.cache
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.AssemblyInfo.cs
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.csproj.CoreCompileInputs.cache
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.sourcelink.json
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\Shopping.C1EB8185.Up2Date
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.dll
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\refint\ShoppingCart.Infrastructure.dll
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.pdb
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ref\ShoppingCart.Infrastructure.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Infrastructure.deps.json
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Infrastructure.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Infrastructure.pdb
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\bin\Debug\net8.0\ShoppingCart.Core.pdb
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.csproj.AssemblyReference.cache
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.AssemblyInfoInputs.cache
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.AssemblyInfo.cs
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.csproj.CoreCompileInputs.cache
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.sourcelink.json
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\Shopping.C1EB8185.Up2Date
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\refint\ShoppingCart.Infrastructure.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ShoppingCart.Infrastructure.pdb
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Infrastructure\obj\Debug\net8.0\ref\ShoppingCart.Infrastructure.dll

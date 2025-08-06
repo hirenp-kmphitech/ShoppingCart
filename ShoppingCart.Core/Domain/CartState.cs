@@ -1,3 +1,5 @@
+using ShoppingCart.Core.Interfaces;
+
 namespace ShoppingCart.Core.Domain
 {
     /// <summary>
@@ -7,14 +9,19 @@ namespace ShoppingCart.Core.Domain
     public class CartState
     {
         private readonly Dictionary<string, CartItem> _items;
+        private readonly ITaxCalculator _taxCalculator;
+        private readonly IDiscountCalculator _discountCalculator;
 
-        public CartState()
+        public CartState(ITaxCalculator taxCalculator, IDiscountCalculator discountCalculator)
         {
             _items = new Dictionary<string, CartItem>(StringComparer.OrdinalIgnoreCase);
+            _taxCalculator = taxCalculator ?? throw new ArgumentNullException(nameof(taxCalculator));
+            _discountCalculator = discountCalculator ?? throw new ArgumentNullException(nameof(discountCalculator));
         }
 
         public IReadOnlyDictionary<string, CartItem> Items => _items;
         public decimal Subtotal { get; private set; }
+        public decimal DiscountTotal { get; private set; }
         public decimal Tax { get; private set; }
         public decimal Total { get; private set; }
 
@@ -26,11 +33,21 @@ namespace ShoppingCart.Core.Domain
             _items[productName] = item ?? throw new ArgumentNullException(nameof(item));
         }
 
-        internal void UpdateTotals(decimal subtotal, decimal tax, decimal total)
+        internal bool RemoveItem(string productName)
+        {
+            if (string.IsNullOrWhiteSpace(productName))
+                throw new ArgumentException("Product name cannot be empty", nameof(productName));
+
+            return _items.Remove(productName);
+        }
+
+        internal void UpdateTotals(decimal subtotal)
         {
             Subtotal = subtotal;
-            Tax = tax;
-            Total = total;
+            DiscountTotal = _discountCalculator.CalculateDiscount(_items.Values, subtotal);
+            var subtotalAfterDiscount = subtotal - DiscountTotal;
+            Tax = _taxCalculator.CalculateTax(subtotalAfterDiscount);
+            Total = subtotalAfterDiscount + Tax;
         }
 
         public CartItem? GetItem(string productName)

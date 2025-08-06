@@ -1,0 +1,24 @@
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\bin\Debug\net8.0\ShoppingCart.Core.deps.json
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\bin\Debug\net8.0\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\bin\Debug\net8.0\ShoppingCart.Core.pdb
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.AssemblyInfoInputs.cache
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.AssemblyInfo.cs
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.csproj.CoreCompileInputs.cache
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.sourcelink.json
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\refint\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.pdb
+E:\.NET\EE - ShoppingCart\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ref\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\bin\Debug\net8.0\ShoppingCart.Core.deps.json
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\bin\Debug\net8.0\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\bin\Debug\net8.0\ShoppingCart.Core.pdb
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.AssemblyInfoInputs.cache
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.AssemblyInfo.cs
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.csproj.CoreCompileInputs.cache
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.sourcelink.json
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\refint\ShoppingCart.Core.dll
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ShoppingCart.Core.pdb
+E:\.NET\EE - ShoppingCart -UpdateRemove\ShoppingCart\ShoppingCart.Core\obj\Debug\net8.0\ref\ShoppingCart.Core.dll

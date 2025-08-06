@@ -14,6 +14,16 @@ namespace ShoppingCart.Core.Interfaces
         Task AddProductAsync(string productName, int quantity);
 
         /// <summary>
+        /// Updates a product to the cart with the updated quantity.
+        /// </summary>
+        Task<bool> UpdateCartAsync(string productName, int quantity);
+
+        /// <summary>
+        /// Remove a product from cart.
+        /// </summary>
+        bool RemoveProduct(string productName);
+
+        /// <summary>
         /// Gets the current state of the shopping cart.
         /// </summary>
         /// <returns>Current cart state including items and totals.</returns>
